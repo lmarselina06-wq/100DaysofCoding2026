@@ -1,4 +1,4 @@
-public class LatihanVoid {
+public class day93 {
     static void cetakJudul() {
         System.out.println("  LATIHAN METHOD VOID");
     }
